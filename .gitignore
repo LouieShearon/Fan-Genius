@@ -1,0 +1,6 @@
+# Build output (recreate with ./build.sh or ./package.sh)
+build/
+package/
+*.zip
+
+.DS_Store
